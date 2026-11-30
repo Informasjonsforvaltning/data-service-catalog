@@ -125,7 +125,6 @@ class RDFHandlerTest {
                     dcat:endpointURL          <http://example.com>;
                     dcat:keyword              "keyword"@en;
                     dcat:landingPage          <http://landing-page.com>;
-                    dcat:mediaType            <https://www.iana.org/assignments/media-types/application/json>;
                     dcat:servesDataset        <http://serves-dataset.com>;
                     dcat:version              "1.0.0";
                     foaf:page                 <http://page.com> .
@@ -253,7 +252,6 @@ class RDFHandlerTest {
                     dcat:endpointURL          <http://example.com>;
                     dcat:keyword              "keyword"@en;
                     dcat:landingPage          <http://landing-page.com>;
-                    dcat:mediaType            <https://www.iana.org/assignments/media-types/application/json>;
                     dcat:servesDataset        <http://serves-dataset.com>;
                     dcat:version              "1.0.0";
                     foaf:page                 <http://page.com> .
@@ -374,7 +372,6 @@ class RDFHandlerTest {
                     dcat:endpointURL          <http://example.com>;
                     dcat:keyword              "keyword"@en;
                     dcat:landingPage          <http://landing-page.com>;
-                    dcat:mediaType            <https://www.iana.org/assignments/media-types/application/json>;
                     dcat:servesDataset        <http://serves-dataset.com>;
                     dcat:version              "1.0.0";
                     foaf:page                 <http://page.com> .
@@ -430,7 +427,6 @@ class RDFHandlerTest {
             Pair("pages", listOf("http://page.com")),
             Pair("landingPage", "http://landing-page.com"),
             Pair("license", "http://license.com"),
-            Pair("mediaTypes", listOf("https://www.iana.org/assignments/media-types/application/json")),
             Pair("accessRights", "http://access-rights.com"),
             Pair("type", "http://type.com"),
             Pair("availability", "http://publications.europa.eu/resource/authority/planned-availability/STABLE"),

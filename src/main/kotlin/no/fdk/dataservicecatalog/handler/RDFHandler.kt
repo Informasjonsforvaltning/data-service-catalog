@@ -26,8 +26,6 @@ import org.apache.jena.vocabulary.OWL
 import org.apache.jena.vocabulary.RDF
 import org.apache.jena.vocabulary.RDFS
 import org.apache.jena.vocabulary.VCARD4
-import org.slf4j.Logger
-import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Component
 import java.io.StringWriter
 import java.lang.Exception
@@ -311,17 +309,6 @@ fun Model.addDataService(dataService: DataServiceEntity, dataServiceUri: String,
         )
     }
 
-    values.mediaTypes?.filter(String::isNotBlank)?.forEach { type ->
-        if (type.startsWith("https://www.iana.org/assignments/media-types/")) {
-            dataServiceResource.addProperty(
-                DCAT.mediaType,
-                safeCreateResource(type),
-            )
-        } else {
-            logger.warn("Non iana media type {} on data service {} was skipped", type, dataService.id)
-        }
-    }
-
     values.accessRights?.takeIf(FileUtils::isURI)?.let {
         dataServiceResource.addProperty(
             DCTerms.accessRights,
@@ -453,5 +440,3 @@ private fun Resource.addLangLiteralFromLocalizedStrings(localizedStrings: Locali
         }
     }
 }
-
-private val logger: Logger = LoggerFactory.getLogger(RDFHandler::class.java)
