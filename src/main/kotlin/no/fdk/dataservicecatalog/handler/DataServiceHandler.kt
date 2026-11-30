@@ -39,7 +39,6 @@ class DataServiceHandler(private val repository: DataServiceRepository, private 
             pages = values.pages,
             landingPage = values.landingPage,
             license = values.license,
-            mediaTypes = values.mediaTypes,
             accessRights = values.accessRights,
             type = values.type,
             availability = values.availability,

@@ -24,7 +24,6 @@ data class DataService(
     override val pages: List<String>?,
     override val landingPage: String?,
     override val license: String?,
-    override val mediaTypes: List<String>?,
     override val accessRights: String?,
     override val type: String?,
     override val availability: String?,
@@ -45,7 +44,6 @@ data class DataService(
     pages,
     landingPage,
     license,
-    mediaTypes,
     accessRights,
     type,
     availability,
@@ -112,10 +110,6 @@ open class DataServiceValues(
     lisens (dct:license)
      */
     open val license: String?,
-    /*
-    medietype (dcat:mediaType)
-     */
-    open val mediaTypes: List<String>?,
     /*
     tilgangsrettigheter (dct:accessRights)
      */

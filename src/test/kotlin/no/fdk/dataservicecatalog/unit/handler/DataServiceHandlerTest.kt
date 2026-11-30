@@ -129,7 +129,6 @@ class DataServiceHandlerTest {
                     pages = null,
                     landingPage = null,
                     license = null,
-                    mediaTypes = null,
                     accessRights = null,
                     type = null,
                     availability = null,
