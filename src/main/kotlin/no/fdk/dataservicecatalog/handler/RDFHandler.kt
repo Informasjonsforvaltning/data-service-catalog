@@ -143,7 +143,7 @@ fun Model.addPublisherData(catalogId: String, organizationCatalogUri: String, pu
             catalogId,
         ).addProperty(
             OWL.sameAs,
-            URIref.encode(publisherUri),
+            safeCreateResource(publisherUri),
         )
 }
 
