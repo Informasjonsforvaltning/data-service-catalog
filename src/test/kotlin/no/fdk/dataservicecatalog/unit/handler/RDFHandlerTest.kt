@@ -84,7 +84,7 @@ class RDFHandlerTest {
                     rdf:type        foaf:Agent;
                     dct:identifier  "$catalogId";
                     <http://www.w3.org/2002/07/owl#sameAs>
-                            "https://data.brreg.no/enhetsregisteret/api/enheter/$catalogId" .
+                            <https://data.brreg.no/enhetsregisteret/api/enheter/$catalogId> .
             
             <$baseUri/data-services/$dataServiceId>
                     rdf:type                  dcat:DataService;
@@ -211,7 +211,7 @@ class RDFHandlerTest {
                     rdf:type        foaf:Agent;
                     dct:identifier  "$catalogId";
                     <http://www.w3.org/2002/07/owl#sameAs>
-                            "https://data.brreg.no/enhetsregisteret/api/enheter/$catalogId" .
+                            <https://data.brreg.no/enhetsregisteret/api/enheter/$catalogId> .
             
             <$baseUri/data-services/$dataServiceId>
                     rdf:type                  dcat:DataService;
@@ -331,7 +331,7 @@ class RDFHandlerTest {
                     rdf:type        foaf:Agent;
                     dct:identifier  "$catalogId";
                     <http://www.w3.org/2002/07/owl#sameAs>
-                            "https://data.brreg.no/enhetsregisteret/api/enheter/$catalogId" .
+                            <https://data.brreg.no/enhetsregisteret/api/enheter/$catalogId> .
 
             <$baseUri/data-services/$dataServiceId>
                     rdf:type                  dcat:DataService;
